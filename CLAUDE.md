@@ -43,7 +43,7 @@ This vault is published as a MkDocs site on GitHub Pages. After ingesting new no
 
 * Update the "Latest Finds" section in `notes/index.md` with the 3 most recently added notes, each from a different topic page.
 * If a topic page was added, renamed or removed, update the `nav:` list in `mkdocs.yml` to match.
-* Commit and push the changes to GitHub (`git add`, `git commit`, `git push`) so the site's GitHub Actions workflow rebuilds and redeploys automatically. `processed/` stays gitignored and is never pushed.
+* Commit and push the changes to GitHub (`git add`, `git commit`, `git push`) so the site's GitHub Actions workflow rebuilds and redeploys automatically. `raw/` and `processed/` stay gitignored and are never pushed.
 
 ## List of Topics
 

@@ -11,3 +11,4 @@
 - 2026-12-22 | Source: `Post  LinkedIn.md` (1 note) | Added a note to `Remote_Sensing.md`; created related page `Urban_Planning.md`; added a pointer in `Natural_Hazards.md`; updated `index.md`; moved source to `processed/Post_LinkedIn_2026-12-22.md`. `New_Notes.md` was empty and left in place
 - 2026-12-23 | Source: user request | Set up the MkDocs website from `spatialthoughts/personal-notes-website-template`: added `mkdocs.yml`, `hooks.py`, `requirements.txt`, `.gitignore` and `.github/workflows/deploy.yml`; added Latest Finds and Topics sections to `index.md`; added Update the Website section to `CLAUDE.md`
 - 2026-12-23 | Source: user request | Added `.obsidian/workspace.json` to `.gitignore`; published the vault to the GitHub repo `andypicke/notes`
+- 2026-12-23 | Source: user request | Added `raw/` to `.gitignore` and stopped tracking it; updated the note about ignored folders in `CLAUDE.md`

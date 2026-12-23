@@ -17,3 +17,6 @@ __pycache__/
 
 # Obsidian per-device state (records recently opened files)
 .obsidian/workspace.json
+
+# Unprocessed notes: kept local
+raw/
