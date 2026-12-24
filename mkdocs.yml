@@ -60,6 +60,7 @@ plugins:
 nav:
   - Home:
     - index.md
+    - AI: AI.md
     - Data: Data.md
     - Embeddings: Embeddings.md
     - Python: Python.md

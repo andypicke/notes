@@ -2,7 +2,7 @@
 
 
 **Summary**: Notes on satellite and aerial imagery, Earth observation data, and the models and tools built on them.
-**Last updated**: 2026-12-22
+**Last updated**: 2026-12-24
 
 ---
 
@@ -17,4 +17,5 @@
 
 ## Related Notes
 
+- geospatial-skills, a catalog of geospatial skills for AI coding agents: see [[AI]]
 - agribound, field boundary delineation from satellite imagery: see [[Agriculture]]
