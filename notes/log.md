@@ -14,3 +14,4 @@
 - 2026-12-23 | Source: user request | Added `raw/` to `.gitignore` and stopped tracking it; updated the note about ignored folders in `CLAUDE.md`
 - 2026-12-23 | Source: `New_Notes.md` (1 note) | Created `SQL.md` with one note, added by title only because its link redirects to a different page; added a pointer in `Data.md`; updated Latest Finds and Topics in `index.md`; added SQL to the nav in `mkdocs.yml`; moved source to `processed/New_Notes_2026-12-23.md`
 - 2026-12-24 | Source: `New_Notes.md` (1 note) | Created `AI.md` with one note; added pointers in `Remote_Sensing.md` and `Embeddings.md`; updated Latest Finds and Topics in `index.md`; added AI to the nav in `mkdocs.yml`; moved source to `processed/New_Notes_2026-12-24.md`
+- 2026-12-24 | Source: user request | Added AI to the Technology Topics list in `CLAUDE.md`
